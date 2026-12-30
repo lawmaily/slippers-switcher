@@ -8,4 +8,4 @@ Java 21, Gradle Kotlin DSL, CLI first; JavaFX desktop UI after the functional MV
 
 Install JDK 21 and set JAVA_HOME to its location. From the project root run `./gradlew clean build` on macOS/Linux or `.\gradlew.bat clean build` in Windows PowerShell. The wrapper downloads Gradle and the build resolves test dependencies on first use.
 
-The project currently provides the package skeleton and test infrastructure only. There is no runnable CLI yet.
+The project currently provides the Java core models, application interfaces and synthetic test fixtures. There is no runnable CLI yet.
