@@ -19,3 +19,11 @@ out/
 /*.json
 *.pem
 *.p12
+
+# Local project notes
+/AGENTS.md
+/ROADMAP.md
+/SPEC.md
+/docs/ARCHITECTURE.md
+/docs/DESIGN.md
+/docs/FEASIBILITY.md
